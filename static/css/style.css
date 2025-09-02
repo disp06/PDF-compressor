@@ -1,0 +1,84 @@
+body {
+    background-color: #1a1a1a;
+    color: #00ff00;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+    border: 2px solid #00ff00;
+    background-color: #000;
+    box-shadow: 0 0 10px #00ff00;
+}
+
+h1 {
+    font-size: 2.5em;
+    text-shadow: 0 0 10px #00ff00;
+    margin-bottom: 20px;
+}
+
+.drop-area {
+    width: 400px;
+    height: 200px;
+    border: 3px dashed #00ff00;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+    cursor: pointer;
+    background-color: #1a1a1a;
+    transition: all 0.3s;
+}
+
+.drop-area:hover, .drop-area.dragover {
+    background-color: #2a2a2a;
+    border-color: #00ffff;
+}
+
+.status {
+    margin: 20px 0;
+    font-size: 1.2em;
+}
+
+.compression-options {
+    margin: 20px 0;
+}
+
+.compression-options button {
+    background-color: #000;
+    color: #00ff00;
+    border: 2px solid #00ff00;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    transition: all 0.3s;
+}
+
+.compression-options button:hover {
+    background-color: #00ff00;
+    color: #000;
+}
+
+.download-section a {
+    display: inline-block;
+    background-color: #000;
+    color: #00ff00;
+    border: 2px solid #00ff00;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+    transition: all 0.3s;
+}
+
+.download-section a:hover {
+    background-color: #00ff00;
+    color: #000;
+}
